@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals | Zhonghan Wang</title>
+<meta name="description" content="This preprint studies minimax regret in bandit optimal transport with fixed marginals and unknown costs, comparing a noisy plan integral (aggregate feedback) with a noisy cost at a revealed pair (located feedback).">
+<meta name="keywords" content="bandit optimal transport, minimax regret, learnability, fixed marginals, Sobolev smoothness, Hölder costs, aggregate feedback, located feedback, singular couplings, online learning, continuum bandits, learning theory">
+<meta name="robots" content="index,follow">
+<meta name="citation_title" content="When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals">
+<meta name="citation_author" content="Wang, Zhonghan">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_doi" content="10.5281/zenodo.24869808">
+<meta name="citation_pdf_url" content="https://github.com/Wangzhonghan311/research/releases/download/v1.0.0/Bandit_Optimal_Transport_Preprint_v2.3.2.pdf">
+<meta name="citation_keywords" content="bandit optimal transport, minimax regret, learnability, fixed marginals, Sobolev smoothness, Hölder costs, aggregate feedback, located feedback, singular couplings, online learning, continuum bandits, learning theory">
+<meta property="og:title" content="When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals">
+<meta property="og:description" content="This preprint studies minimax regret in bandit optimal transport with fixed marginals and unknown costs, comparing a noisy plan integral (aggregate feedback) with a noisy cost at a revealed pair (located feedback).">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals","headline":"When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals","author":{"@type":"Person","name":"Zhonghan Wang","alternateName":"王钟瀚","sameAs":["https://orcid.org/0009-0005-0318-3804","https://github.com/Wangzhonghan311"]},"datePublished":"2026-12-06","version":"1.0.0","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.5281/zenodo.24869808"},"sameAs":"https://doi.org/10.5281/zenodo.24869808","url":"https://doi.org/10.5281/zenodo.24869808","description":"This preprint studies minimax regret in bandit optimal transport with fixed marginals and unknown costs, comparing a noisy plan integral (aggregate feedback) with a noisy cost at a revealed pair (located feedback).","keywords":"bandit optimal transport, minimax regret, learnability, fixed marginals, Sobolev smoothness, Hölder costs, aggregate feedback, located feedback, singular couplings, online learning, continuum bandits, learning theory","encoding":{"@type":"MediaObject","contentUrl":"https://github.com/Wangzhonghan311/research/releases/download/v1.0.0/Bandit_Optimal_Transport_Preprint_v2.3.2.pdf","encodingFormat":"application/pdf"}}</script>
+<style>
+:root{color-scheme:light dark;--ink:#172333;--muted:#526174;--accent:#125b99;--line:#dbe3ec;--paper:#fff;--soft:#f4f7fa}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:900px;margin:0 auto;padding:58px 26px 64px}header{border-bottom:1px solid var(--line);padding-bottom:26px;margin-bottom:32px}h1{font-size:clamp(1.85rem,5vw,3rem);line-height:1.2;letter-spacing:-.035em;margin:18px 0 12px}h2{font-size:1.28rem;line-height:1.4;margin:36px 0 12px}p{margin:10px 0}a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.kicker{font-size:.83rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.muted{color:var(--muted)}.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}.result{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:12px 0}.result strong{display:block;font-size:1rem}.formula{font-size:1.25rem;font-weight:650}pre{overflow:auto;background:var(--soft);border:1px solid var(--line);padding:16px;border-radius:8px;font-size:.82rem;line-height:1.55}footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}@media(prefers-color-scheme:dark){:root{--ink:#e9eef5;--muted:#abb9ca;--accent:#8fc5ff;--line:#334154;--paper:#141c27;--soft:#1b2634}}
+</style></head><body><main>
+<header><div class="kicker">Research · Theoretical machine learning · Preprint</div>
+<h1>When Is Bandit Optimal Transport Learnable?</h1>
+<p class="muted" style="font-size:1.18rem">Smoothness and Feedback under Fixed Marginals</p>
+<p><strong>Zhonghan Wang (王钟瀚)</strong> · 6 December 2026 · Zenodo v1.0.0</p>
+<p><a href="https://orcid.org/0009-0005-0318-3804">ORCID 0009-0005-0318-3804</a> · DOI: <a href="https://doi.org/10.5281/zenodo.24869808">10.5281/zenodo.24869808</a></p>
+<nav class="links" aria-label="Paper and materials"><a href="https://github.com/Wangzhonghan311/research/releases/download/v1.0.0/Bandit_Optimal_Transport_Preprint_v2.3.2.pdf">Preprint PDF</a><a href="https://doi.org/10.5281/zenodo.24869808">Zenodo record</a><a href="https://github.com/Wangzhonghan311/research/releases/tag/v1.0.0">Code, LaTeX and reproducibility</a><a href="https://github.com/Wangzhonghan311/research">Research repository</a></nav></header>
+<section aria-labelledby="abstract"><h2 id="abstract">Research summary</h2><p>This preprint studies minimax regret in bandit optimal transport with fixed marginals and unknown costs, comparing a noisy plan integral (aggregate feedback) with a noisy cost at a revealed pair (located feedback). The results characterize a smoothness threshold and compare statistical learning rates under the two observation models.</p></section>
+<section aria-labelledby="results"><h2 id="results">Main theoretical results</h2>
+<div class="result"><strong>Aggregate feedback: Sobolev learnability threshold</strong><p class="formula">s = d/2</p><p>For periodic uniform (Haar) marginals on a d-dimensional torus, the aggregate-feedback Sobolev learnability threshold is s = d/2. Worst-case cumulative regret is linear for smooth amplitude-capped Sobolev costs at or below the threshold; above it, for a = s − d/2 in (0, 2], the minimax regret exponent is 1 − a/(3d + 2a), up to logarithmic factors.</p></div>
+<div class="result"><strong>Aggregate versus located feedback</strong><p class="formula">d = 2, α = 1: T<sup>7/8</sup> versus T<sup>5/6</sup></p><p>For a common bounded α-Hölder cost class with uniform cube marginals, equal fixed positive Gaussian sensor-noise variance and equal paid-label budgets, the aggregate and located minimax regret exponents are 1 − α/(3d + 2α) and 1 − α/(2d + 2α), respectively. The located policy also uses uncharged marginal samples and batch assignment. For d = 2 and α = 1, the exponents are 7/8 and 5/6.</p></div>
+<div class="result"><strong>Repeated-measurement trade-off</strong><p>Under exact plan-mean measurements with independent sensor noise and no extra design noise, averaging q_T ≍ T^[d/(2d+2α)] measurements per bill recovers the located-feedback exponent in the paper's comparison.</p></div>
+<p class="muted">These statements are limited to the specified models and assumptions; see the full manuscript for definitions, theorems and proofs. Statistical regret rates are not a practical latency guarantee.</p></section>
+<section lang="zh-Hans"><h2>中文研究概述</h2><p>本文研究固定边际与未知成本下的 Bandit 最优传输问题，比较聚合反馈与可定位反馈的最小最大遗憾。对周期均匀边际的 Sobolev 成本模型，论文研究光滑度临界条件 s = d/2；在共同的有界 Hölder 成本类及指定反馈模型下，比较两种反馈的学习速率。二维 Lipschitz 情形的遗憾指数分别为 7/8 和 5/6。完整条件和证明见论文。</p></section>
+<section><h2>Reproducibility</h2><p>The versioned <a href="https://github.com/Wangzhonghan311/research/releases/tag/v1.0.0">GitHub release</a> contains the PDF, reproducibility archive, signed LaTeX source and SHA-256 checksums. The <a href="https://doi.org/10.5281/zenodo.24869808">Zenodo record</a> is the persistent scholarly citation.</p></section>
+<section><h2>Cite this work</h2><p>Wang, Z. (2026). <em>When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals</em> (Version 1.0.0) [Preprint]. Zenodo. <a href="https://doi.org/10.5281/zenodo.24869808">10.5281/zenodo.24869808</a>.</p><pre><code>@misc{wang2026banditot,
+  author = {Wang, Zhonghan},
+  title = {When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals},
+  year = {2026},
+  month = dec,
+  howpublished = {Zenodo preprint, version 1.0.0},
+  doi = {10.5281/zenodo.24869808},
+  url = {https://doi.org/10.5281/zenodo.24869808}
+}</code></pre><p><a href="https://github.com/Wangzhonghan311/research/blob/main/CITATION.cff">Citation File Format (CFF)</a></p></section>
+<footer>Public preprint · No claim of peer-reviewed acceptance. Keywords: bandit optimal transport, minimax regret, learnability, fixed marginals, Sobolev smoothness, Hölder costs, aggregate feedback, located feedback, singular couplings, online learning, continuum bandits, learning theory.</footer>
+</main></body></html>

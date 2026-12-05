@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo preprint when using this research."
+title: "When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals"
+authors:
+  - family-names: Wang
+    given-names: Zhonghan
+    orcid: "https://orcid.org/0009-0005-0318-3804"
+version: "1.0.0"
+date-released: 2026-12-06
+doi: "10.5281/zenodo.24869808"
+url: "https://doi.org/10.5281/zenodo.24869808"
+repository-code: "https://github.com/Wangzhonghan311/research"
+keywords:
+  - bandit optimal transport
+  - minimax regret
+  - learnability
+  - Sobolev smoothness
+  - fixed marginals
+  - aggregate feedback
+  - located feedback
+  - online learning
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: Wang
+      given-names: Zhonghan
+      orcid: "https://orcid.org/0009-0005-0318-3804"
+  title: "When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals"
+  year: 2026
+  doi: "10.5281/zenodo.24869808"
+  url: "https://doi.org/10.5281/zenodo.24869808"
+  notes: "Zenodo preprint, version 1.0.0; manuscript v2.3.2."
