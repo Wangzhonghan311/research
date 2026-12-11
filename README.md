@@ -2,6 +2,8 @@
 
 [ORCID 0009-0005-0318-3804](https://orcid.org/0009-0005-0318-3804)
 
+[A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five](https://wangzhonghan311.github.io/research/sniep5/) · [Lean 4](https://github.com/Wangzhonghan311/sniep5)
+
 ## When Is Bandit Optimal Transport Learnable?
 
 **Smoothness and Feedback under Fixed Marginals**  

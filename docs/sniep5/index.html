@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five | Zhonghan Wang</title>
+  <meta name="description" content="Zhonghan Wang’s SNIEP₅ preprint gives a finite algebraic criterion for the five-dimensional symmetric nonnegative inverse eigenvalue problem, with a Lean 4 formalization.">
+  <meta name="citation_title" content="A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five">
+  <meta name="citation_author" content="Zhonghan Wang">
+  <meta name="citation_publication_date" content="2026/12/11">
+  <meta name="citation_doi" content="10.5281/zenodo.25075851">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/sniep5/SNIEP5_Finite_Algebraic_Criterion_Preprint_v2.0.0.pdf">
+  <link rel="canonical" href="https://wangzhonghan311.github.io/research/sniep5/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five",
+  "headline": "A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five",
+  "author": {
+    "@type": "Person",
+    "name": "Zhonghan Wang",
+    "sameAs": "https://orcid.org/0009-0005-0318-3804"
+  },
+  "datePublished": "2026-12-11",
+  "version": "2.0.0",
+  "description": "Zhonghan Wang’s SNIEP₅ preprint gives a finite algebraic criterion for the five-dimensional symmetric nonnegative inverse eigenvalue problem, with a Lean 4 formalization.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25075851"
+  },
+  "url": "https://wangzhonghan311.github.io/research/sniep5/",
+  "sameAs": "https://doi.org/10.5281/zenodo.25075851",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://wangzhonghan311.github.io/research/sniep5/SNIEP5_Finite_Algebraic_Criterion_Preprint_v2.0.0.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: #172333;
+      --accent: #125b99;
+      --line: #dbe3ec;
+      --paper: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9eef5;
+        --accent: #8fc5ff;
+        --line: #334154;
+        --paper: #141c27;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 4vw, 26px) 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(1.85rem, 5vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.28rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p><a href="../">Zhonghan Wang · Research</a></p>
+    <h1>A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five</h1>
+    <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-11">11 December 2026</time> · Preprint v2.0.0</p>
+    <nav class="links" aria-label="Paper and materials">
+      <a href="SNIEP5_Finite_Algebraic_Criterion_Preprint_v2.0.0.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25075851">Zenodo and reproducibility archive</a>
+      <a href="https://github.com/Wangzhonghan311/sniep5">Lean 4 formalization</a>
+    </nav>
+  </header>
+  <section aria-labelledby="abstract">
+    <h2 id="abstract">Abstract</h2>
+    <p>We give a complete finite algebraic characterization of the spectra of entrywise nonnegative real symmetric matrices of order five. In the nontrivial positive low-trace region, the criterion consists of a trace-zero shift, four univariate reflection-symmetric cycle tests (each partitioned into at most 43 sign-invariant cells), and a finite algebraic test for a non-reflection-symmetric cycle. The proof uses the extreme-support theorem of Loewy and McDonald, a second-order isospectral positivity argument valid at repeated eigenvalues, and explicit elimination of the remaining complementary commuting pairs. The raw resultant has degree 251, and removing resultant multiplicity attributable to inadmissible roots yields an upper bound of 144 distinct admissible parameter pairs; a fiber where the removed multiplicity is positive can still contain an admissible pair. Together with internal first-principles proofs of the McDonald–Neumann inequality, Spector&#x27;s trace-zero characterization, and the Loewy–McDonald extreme-support theorem, the realizability equivalence and both finite bounds are formally verified in Lean 4 and Mathlib using only standard axioms (propext, Classical.choice, Quot.sound), with zero sorry and zero custom axioms.</p>
+  </section>
+  <section aria-labelledby="citation">
+    <h2 id="citation">Citation</h2>
+    <p>Wang, Z. (2026). <cite>A finite algebraic criterion for the symmetric nonnegative inverse eigenvalue problem in dimension five</cite> (Version 2.0.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25075851">10.5281/zenodo.25075851</a>.</p>
+  </section>
+</main>
+</body>
+</html>
