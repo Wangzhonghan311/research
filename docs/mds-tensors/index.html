@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coherent sums of pairwise resources for half-rate linear MDS tensors | Zhonghan Wang</title>
+  <meta name="description" content="Zhonghan Wang studies the cost of coherent sums for half-rate linear MDS tensors, with a finite-fidelity lower bound and asymptotic bounds for variable edge dimensions.">
+  <meta name="citation_title" content="Coherent sums of pairwise resources for half-rate linear MDS tensors">
+  <meta name="citation_author" content="Zhonghan Wang">
+  <meta name="citation_publication_date" content="2026/12/17">
+  <meta name="citation_doi" content="10.5281/zenodo.25302557">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/mds-tensors/Wang_MDS_v1.0.0.pdf">
+  <link rel="canonical" href="https://wangzhonghan311.github.io/research/mds-tensors/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Coherent sums of pairwise resources for half-rate linear MDS tensors",
+  "headline": "Coherent sums of pairwise resources for half-rate linear MDS tensors",
+  "author": {
+    "@type": "Person",
+    "name": "Zhonghan Wang"
+  },
+  "datePublished": "2026-12-17",
+  "version": "1.0.0",
+  "description": "Zhonghan Wang studies the cost of coherent sums for half-rate linear MDS tensors, with a finite-fidelity lower bound and asymptotic bounds for variable edge dimensions.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25302557"
+  },
+  "url": "https://wangzhonghan311.github.io/research/mds-tensors/",
+  "sameAs": "https://doi.org/10.5281/zenodo.25302557",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://wangzhonghan311.github.io/research/mds-tensors/Wang_MDS_v1.0.0.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+  </script>
+  <style>:root {
+      color-scheme: light dark;
+      --ink: #172333;
+      --accent: #125b99;
+      --line: #dbe3ec;
+      --paper: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9eef5;
+        --accent: #8fc5ff;
+        --line: #334154;
+        --paper: #141c27;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 4vw, 26px) 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(1.85rem, 5vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.28rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 20px;
+    }
+    a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p><a href="../">Zhonghan Wang · Research</a></p>
+    <h1>Coherent sums of pairwise resources for half-rate linear MDS tensors</h1>
+    <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-17">17 December 2026</time> · Preprint v1.0.0</p>
+    <nav class="links" aria-label="Paper and materials">
+      <a href="Wang_MDS_v1.0.0.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25302557">Zenodo archive</a>
+      <a href="https://github.com/Wangzhonghan311/mds-tensors/releases/tag/v1.0.0">Code and partial Lean proofs</a>
+    </nav>
+  </header>
+  <section>
+    <h2>Abstract</h2>
+    <p>We study the cost of preparing a code tensor by a sum of local linear images of pairwise diagonal tensors. A branch pays the sum of its logarithmic edge dimensions. We charge the most expensive branch and allow subexponentially many branches in the number of copies.</p>
+    <p>For a linear [m, m/2] MDS code, fixing the edge dimensions across branches costs m−1 in units of the logarithmic local dimension. Allowing the dimensions to vary gives a cost between a Gaussian order statistic and √(m(m−1)/2) at every fixed positive fidelity threshold. The ratio to the fixed cost tends to 1/√2 as even m grows.</p>
+    <p>The lower bound uses the boundary flux and spectral results of OpenAI’s preprint on arithmetic tensor geometry. We extend the shared-label correlation argument to these code tensors by a dual-code check at every lattice junction. The upper bound uses exact restriction via spectral comparison from the same preprint. Neither model charges for conditioning of local maps.</p>
+  </section>
+  <section>
+    <h2>Scope and verification</h2>
+    <p>Section 2 lists the external assumptions. The <a href="https://github.com/Wangzhonghan311/mds-tensors">repository</a> contains finite examples and Lean 4 proofs of selected steps, including a conditional network inequality. The paper describes the contributions of AI systems. This preprint has not undergone journal peer review.</p>
+  </section>
+  <section>
+    <h2>Citation</h2>
+    <p>Wang, Z. (2026). <em>Coherent sums of pairwise resources for half-rate linear MDS tensors</em> (Version 1.0.0) [Preprint]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25302557">10.5281/zenodo.25302557</a>.</p>
+  </section>
+</main>
+</body>
+</html>
