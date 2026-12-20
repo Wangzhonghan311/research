@@ -8,6 +8,7 @@
   <meta name="citation_title" content="Approximate Attention Rank and State Dimension in Transformer Retrieval">
   <meta name="citation_author" content="Zhonghan Wang">
   <meta name="citation_publication_date" content="2026/12/21">
+  <meta name="citation_doi" content="10.5281/zenodo.25459282">
   <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/attention-rank/attention-rank.pdf">
   <meta name="citation_language" content="en">
   <link rel="canonical" href="https://wangzhonghan311.github.io/research/attention-rank/">
@@ -24,15 +25,20 @@
   },
   "datePublished": "2026-12-21",
   "version": "5.3",
-  "description": "How many attention patterns are needed to retrieve D ≥ 2 minima over the same T tokens? We center the data probabilities of every query and head in one run and stack the rows across layers. Let δ_T be the supremum over inputs of the distance to rank less than D in maximum row ℓ₁ norm. For two layers, a fixed nondegenerate target and fixed polynomial budgets on parameters and second-layer inverse temperature, uniform error E at row dimension n satisfies E + C Q_* δ_T ≥ c/n² for n² ≤ Tᵃ, 0 < a < 1, where Q_* measures downstream amplification. At error T^(−a), even input-dependent fits with Q_* δ_T = O(T^(−a)) force n = Ω(T^(a/2)). With sufficient polynomial budgets, uniform attention matches this rate, whereas one head with D directions and positions suffices at constant dimension.",
+  "description": "How many attention patterns are needed to retrieve D ≥ 2 minima over the same T tokens? We center the data probabilities of every query and head in one run and stack the rows across layers. Let δ_T be the supremum over inputs of the distance to rank less than D in maximum row ℓ₁ norm. For two layers, a fixed nondegenerate target and fixed polynomial budgets on parameters and second-layer inverse temperature, uniform error E at row dimension n satisfies E + C Q_* δ_T ≥ c/n² for n² ≤ Tᵃ, 0 \u003c a \u003c 1, where Q_* measures downstream amplification. At error T^(−a), even input-dependent fits with Q_* δ_T = O(T^(−a)) force n = Ω(T^(a/2)). With sufficient polynomial budgets, uniform attention matches this rate, whereas one head with D directions and positions suffices at constant dimension.",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.25459282"
+  },
   "url": "https://wangzhonghan311.github.io/research/attention-rank/",
-  "sameAs": "https://github.com/Wangzhonghan311/attention-rank/releases/tag/v5.3",
+  "sameAs": "https://doi.org/10.5281/zenodo.25459282",
   "encoding": {
     "@type": "MediaObject",
     "contentUrl": "https://wangzhonghan311.github.io/research/attention-rank/attention-rank.pdf",
     "encodingFormat": "application/pdf"
   },
-  "abstract": "How many attention patterns are needed to retrieve D ≥ 2 minima over the same T tokens? We center the data probabilities of every query and head in one run and stack the rows across layers. Let δ_T be the supremum over inputs of the distance to rank less than D in maximum row ℓ₁ norm. For two layers, a fixed nondegenerate target and fixed polynomial budgets on parameters and second-layer inverse temperature, uniform error E at row dimension n satisfies E + C Q_* δ_T ≥ c/n² for n² ≤ Tᵃ, 0 < a < 1, where Q_* measures downstream amplification. At error T^(−a), even input-dependent fits with Q_* δ_T = O(T^(−a)) force n = Ω(T^(a/2)). With sufficient polynomial budgets, uniform attention matches this rate, whereas one head with D directions and positions suffices at constant dimension.",
+  "abstract": "How many attention patterns are needed to retrieve D ≥ 2 minima over the same T tokens? We center the data probabilities of every query and head in one run and stack the rows across layers. Let δ_T be the supremum over inputs of the distance to rank less than D in maximum row ℓ₁ norm. For two layers, a fixed nondegenerate target and fixed polynomial budgets on parameters and second-layer inverse temperature, uniform error E at row dimension n satisfies E + C Q_* δ_T ≥ c/n² for n² ≤ Tᵃ, 0 \u003c a \u003c 1, where Q_* measures downstream amplification. At error T^(−a), even input-dependent fits with Q_* δ_T = O(T^(−a)) force n = Ω(T^(a/2)). With sufficient polynomial budgets, uniform attention matches this rate, whereas one head with D directions and positions suffices at constant dimension.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "dateModified": "2026-12-21"
 }
@@ -122,6 +128,7 @@
     <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-21">21 December 2026</time> · Preprint v5.3</p>
     <nav class="links" aria-label="Paper and materials">
       <a href="attention-rank.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25459282">Zenodo archive</a>
       <a href="https://github.com/Wangzhonghan311/attention-rank/releases/tag/v5.3">Source and data</a>
       <a href="https://github.com/Wangzhonghan311/attention-rank/blob/v5.3/replication/REVIEW.md">Reproduction guide</a>
     </nav>
@@ -141,7 +148,7 @@
   </section>
   <section>
     <h2>Citation</h2>
-    <p>Wang, Z. (2026). <cite>Approximate Attention Rank and State Dimension in Transformer Retrieval</cite> (Version 5.3). <a href="https://github.com/Wangzhonghan311/attention-rank/releases/tag/v5.3">Author’s preprint</a>.</p>
+    <p>Wang, Z. (2026). <cite>Approximate Attention Rank and State Dimension in Transformer Retrieval</cite> (Version 5.3). Zenodo. <a href="https://doi.org/10.5281/zenodo.25459282">10.5281/zenodo.25459282</a>.</p>
   </section>
 </main>
 </body>
