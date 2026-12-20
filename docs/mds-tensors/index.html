@@ -9,7 +9,7 @@
   <meta name="citation_author" content="Zhonghan Wang">
   <meta name="citation_publication_date" content="2026/12/17">
   <meta name="citation_doi" content="10.5281/zenodo.25302557">
-  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/mds-tensors/Wang_MDS_v1.0.0.pdf">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/mds-tensors/mds-tensors-author-revision.pdf">
   <link rel="canonical" href="https://wangzhonghan311.github.io/research/mds-tensors/">
   <script type="application/ld+json">
 {
@@ -33,9 +33,10 @@
   "sameAs": "https://doi.org/10.5281/zenodo.25302557",
   "encoding": {
     "@type": "MediaObject",
-    "contentUrl": "https://wangzhonghan311.github.io/research/mds-tensors/Wang_MDS_v1.0.0.pdf",
+    "contentUrl": "https://wangzhonghan311.github.io/research/mds-tensors/mds-tensors-author-revision.pdf",
     "encodingFormat": "application/pdf"
-  }
+  },
+  "dateModified": "2026-12-20"
 }
   </script>
   <style>:root {
@@ -115,9 +116,11 @@
     <h1>Coherent sums of pairwise resources for half-rate linear MDS tensors</h1>
     <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-17">17 December 2026</time> · Preprint v1.0.0</p>
     <nav class="links" aria-label="Paper and materials">
-      <a href="Wang_MDS_v1.0.0.pdf">Paper PDF</a>
-      <a href="https://doi.org/10.5281/zenodo.25302557">Zenodo archive</a>
-      <a href="https://github.com/Wangzhonghan311/mds-tensors/releases/tag/v1.0.0">Code and partial Lean proofs</a>
+      <a href="mds-tensors-author-revision.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25302557">Original Zenodo archive</a>
+      <a href="https://github.com/Wangzhonghan311/mds-tensors/releases/tag/author-revision-20261220">Source and checksums</a>
+      <a href="https://github.com/Wangzhonghan311/mds-tensors/tree/0ce9b94d2a98ab10033b919104a8a098a6637f1f">Lean 4</a>
+      <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000301&amp;version=1">Palomar record</a>
     </nav>
   </header>
   <section>
@@ -126,10 +129,16 @@
     <p>For a linear [m, m/2] MDS code, fixing the edge dimensions across branches costs m−1 in units of the logarithmic local dimension. Allowing the dimensions to vary gives a cost between a Gaussian order statistic and √(m(m−1)/2) at every fixed positive fidelity threshold. The ratio to the fixed cost tends to 1/√2 as even m grows.</p>
     <p>The lower bound uses the boundary flux and spectral results of OpenAI’s preprint on arithmetic tensor geometry. We extend the shared-label correlation argument to these code tensors by a dual-code check at every lattice junction. The upper bound uses exact restriction via spectral comparison from the same preprint. Neither model charges for conditioning of local maps.</p>
   </section>
-  <section>
-    <h2>Scope and verification</h2>
-    <p>Section 2 lists the external assumptions. The <a href="https://github.com/Wangzhonghan311/mds-tensors">repository</a> contains finite examples and Lean 4 proofs of selected steps, including a conditional network inequality. The paper describes the contributions of AI systems. This preprint has not undergone journal peer review.</p>
+  <section aria-labelledby="contributions">
+    <h2 id="contributions">Contributions</h2>
+    <p>Zhonghan Wang directed the investigation, requested formal verification and checked the derivations of the fixed- and variable-capacity bounds, including their use of external results. He takes responsibility for the results. OpenAI language models proposed the candidate construction and contributed to the mathematical argument, implementation and drafting of the manuscript.</p>
   </section>
+  <section>
+    <h2>Verification</h2>
+    <p>The seven formalized results concern cancellation across three balanced cuts in the four-party case. The exact optimum for variable capacities remains open.</p>
+    <p>This preprint has not been peer reviewed. The 20 December 2026 revision clarifies attribution and leaves the mathematics unchanged.</p>
+  </section>
+
   <section>
     <h2>Citation</h2>
     <p>Wang, Z. (2026). <em>Coherent sums of pairwise resources for half-rate linear MDS tensors</em> (Version 1.0.0) [Preprint]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25302557">10.5281/zenodo.25302557</a>.</p>

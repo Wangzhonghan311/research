@@ -1,2 +1,2 @@
 https://wangzhonghan311.github.io/research/mds-tensors/
-https://wangzhonghan311.github.io/research/mds-tensors/Wang_MDS_v1.0.0.pdf
+https://wangzhonghan311.github.io/research/mds-tensors/mds-tensors-author-revision.pdf

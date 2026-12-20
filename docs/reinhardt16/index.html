@@ -7,9 +7,9 @@
   <meta name="description" content="Among convex equilateral polygons with sixteen vertices and diameter at most one, the polygon constructed by Bingane and Audet uniquely maximizes the perimeter up to congruence.">
   <meta name="citation_title" content="The maximum perimeter of a convex equilateral 16-gon of diameter at most one">
   <meta name="citation_author" content="Zhonghan Wang">
-  <meta name="citation_publication_date" content="2026/12/12">
-  <meta name="citation_doi" content="10.5281/zenodo.25117073">
-  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/reinhardt16/reinhardt16-v1.1.0.pdf">
+  <meta name="citation_publication_date" content="2026/12/20">
+  <meta name="citation_doi" content="10.5281/zenodo.25440632">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/reinhardt16/reinhardt16-author-revision.pdf">
   <meta name="citation_language" content="en">
   <link rel="canonical" href="https://wangzhonghan311.github.io/research/reinhardt16/">
   <script type="application/ld+json">
@@ -23,23 +23,24 @@
     "name": "Zhonghan Wang",
     "sameAs": "https://orcid.org/0009-0005-0318-3804"
   },
-  "datePublished": "2026-12-12",
-  "version": "1.1.0",
+  "datePublished": "2026-12-20",
+  "version": "1.1.1",
   "description": "Among convex equilateral polygons with sixteen vertices and diameter at most one, the polygon constructed by Bingane and Audet uniquely maximizes the perimeter up to congruence. We use the difference body to bound radial displacements, reduce the possible edge signs to a single orbit and obtain rigidity from the closure equation. A Lean 4 proof covers both orientations and permits collinear boundary vertices.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
-    "value": "10.5281/zenodo.25117073"
+    "value": "10.5281/zenodo.25440632"
   },
   "url": "https://wangzhonghan311.github.io/research/reinhardt16/",
-  "sameAs": "https://doi.org/10.5281/zenodo.25117073",
+  "sameAs": "https://doi.org/10.5281/zenodo.25440632",
   "encoding": {
     "@type": "MediaObject",
-    "contentUrl": "https://wangzhonghan311.github.io/research/reinhardt16/reinhardt16-v1.1.0.pdf",
+    "contentUrl": "https://wangzhonghan311.github.io/research/reinhardt16/reinhardt16-author-revision.pdf",
     "encodingFormat": "application/pdf"
   },
   "abstract": "Among convex equilateral polygons with sixteen vertices and diameter at most one, the polygon constructed by Bingane and Audet uniquely maximizes the perimeter up to congruence. We use the difference body to bound radial displacements, reduce the possible edge signs to a single orbit and obtain rigidity from the closure equation. A Lean 4 proof covers both orientations and permits collinear boundary vertices.",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-20"
 }
   </script>
   <style>
@@ -124,25 +125,33 @@
   <header>
     <a href="../#other-preprints">Zhonghan Wang · Research</a>
     <h1>The maximum perimeter of a convex equilateral 16-gon of diameter at most one</h1>
-    <p><strong>Zhonghan Wang</strong> (project maintainer) · <time datetime="2026-12-12">12 December 2026</time> · Preprint v1.1.0</p>
+    <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-20">20 December 2026</time> · Preprint v1.1.1</p>
     <nav class="links" aria-label="Paper and materials">
-      <a href="reinhardt16-v1.1.0.pdf">Paper PDF</a>
-      <a href="https://doi.org/10.5281/zenodo.25117073">Zenodo record</a>
-      <a href="https://github.com/Wangzhonghan311/reinhardt16/releases/tag/v1.1.0">Code and verification files</a>
+      <a href="reinhardt16-author-revision.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25440632">Zenodo archive</a>
+      <a href="https://github.com/Wangzhonghan311/reinhardt16/releases/tag/v1.1.1">Source and checksums</a>
+      <a href="https://github.com/Wangzhonghan311/reinhardt16/tree/b266c214d0c84503b48bfdc7e21aa1806871123c">Lean 4</a>
+      <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-15-000017&amp;version=1">Palomar record</a>
     </nav>
   </header>
   <section aria-labelledby="abstract">
     <h2 id="abstract">Abstract</h2>
     <p>Among convex equilateral polygons with sixteen vertices and diameter at most one, the polygon constructed by Bingane and Audet uniquely maximizes the perimeter up to congruence. We use the difference body to bound radial displacements, reduce the possible edge signs to a single orbit and obtain rigidity from the closure equation. A Lean 4 proof covers both orientations and permits collinear boundary vertices.</p>
   </section>
-  <section aria-labelledby="citation">
-    <h2 id="citation">Citation</h2>
-    <p>Wang, Z. (2026). <cite>The maximum perimeter of a convex equilateral 16-gon of diameter at most one</cite> (Version 1.1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25117073">10.5281/zenodo.25117073</a>.</p>
-  </section>
   <section aria-labelledby="contributions">
     <h2 id="contributions">Contributions</h2>
-    <p>Codex developed the proof from an exploratory polar reduction, produced the Lean formalization and verification scripts, and drafted the text. This is a computational research preprint. It has not been peer reviewed.</p>
+    <p>Zhonghan Wang led the research, set its direction and specified the verification requirements. He takes responsibility for the paper. OpenAI Codex contributed to the development of the proof from an exploratory polar reduction, produced the Lean formalization and verification scripts, and drafted the manuscript.</p>
   </section>
+  <section>
+    <h2>Verification</h2>
+    <p>The formalization covers global optimality and uniqueness up to congruence.</p>
+    <p>This preprint has not been peer reviewed. The 20 December 2026 revision clarifies attribution and leaves the mathematics unchanged.</p>
+  </section>
+  <section aria-labelledby="citation">
+    <h2 id="citation">Citation</h2>
+    <p>Wang, Z. (2026). <cite>The maximum perimeter of a convex equilateral 16-gon of diameter at most one</cite> (Version 1.1.1). Zenodo. <a href="https://doi.org/10.5281/zenodo.25440632">10.5281/zenodo.25440632</a>.</p>
+  </section>
+
 </main>
 </body>
 </html>

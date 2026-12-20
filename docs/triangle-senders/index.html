@@ -7,9 +7,9 @@
   <meta name="description" content="A positive signal sender for triangles is a graph in which one can colour the edges red and blue without creating a monochromatic triangle, but two specified edges always receive the same colour.">
   <meta name="citation_title" content="Positive signal senders for triangles in graphs without four-cliques">
   <meta name="citation_author" content="Zhonghan Wang">
-  <meta name="citation_publication_date" content="2026/12/12">
-  <meta name="citation_doi" content="10.5281/zenodo.25117309">
-  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/triangle-senders/triangle-senders-v1.1.0.pdf">
+  <meta name="citation_publication_date" content="2026/12/20">
+  <meta name="citation_doi" content="10.5281/zenodo.25440682">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/triangle-senders/triangle-senders-author-revision.pdf">
   <meta name="citation_language" content="en">
   <link rel="canonical" href="https://wangzhonghan311.github.io/research/triangle-senders/">
   <script type="application/ld+json">
@@ -23,23 +23,24 @@
     "name": "Zhonghan Wang",
     "sameAs": "https://orcid.org/0009-0005-0318-3804"
   },
-  "datePublished": "2026-12-12",
-  "version": "1.1.0",
+  "datePublished": "2026-12-20",
+  "version": "1.1.1",
   "description": "A positive signal sender for triangles is a graph in which one can colour the edges red and blue without creating a monochromatic triangle, but two specified edges always receive the same colour. We prove that in every K₄-free graph of order at most 18, any two distinct edges can be given different colours while avoiding monochromatic triangles. Thus a K₄-free positive signal sender has at least 19 vertices, even for adjacent edges. A certificate of colourings on nine vertices reduces the proof to seven exceptional graphs.",
   "identifier": {
     "@type": "PropertyValue",
     "propertyID": "DOI",
-    "value": "10.5281/zenodo.25117309"
+    "value": "10.5281/zenodo.25440682"
   },
   "url": "https://wangzhonghan311.github.io/research/triangle-senders/",
-  "sameAs": "https://doi.org/10.5281/zenodo.25117309",
+  "sameAs": "https://doi.org/10.5281/zenodo.25440682",
   "encoding": {
     "@type": "MediaObject",
-    "contentUrl": "https://wangzhonghan311.github.io/research/triangle-senders/triangle-senders-v1.1.0.pdf",
+    "contentUrl": "https://wangzhonghan311.github.io/research/triangle-senders/triangle-senders-author-revision.pdf",
     "encodingFormat": "application/pdf"
   },
   "abstract": "A positive signal sender for triangles is a graph in which one can colour the edges red and blue without creating a monochromatic triangle, but two specified edges always receive the same colour. We prove that in every K₄-free graph of order at most 18, any two distinct edges can be given different colours while avoiding monochromatic triangles. Thus a K₄-free positive signal sender has at least 19 vertices, even for adjacent edges. A certificate of colourings on nine vertices reduces the proof to seven exceptional graphs.",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateModified": "2026-12-20"
 }
   </script>
   <style>
@@ -124,25 +125,33 @@
   <header>
     <a href="../#other-preprints">Zhonghan Wang · Research</a>
     <h1>Positive signal senders for triangles in graphs without four-cliques</h1>
-    <p><strong>Zhonghan Wang</strong> (project maintainer) · <time datetime="2026-12-12">12 December 2026</time> · Preprint v1.1.0</p>
+    <p><strong>Zhonghan Wang</strong> · <time datetime="2026-12-20">20 December 2026</time> · Preprint v1.1.1</p>
     <nav class="links" aria-label="Paper and materials">
-      <a href="triangle-senders-v1.1.0.pdf">Paper PDF</a>
-      <a href="https://doi.org/10.5281/zenodo.25117309">Zenodo record</a>
-      <a href="https://github.com/Wangzhonghan311/triangle-senders/releases/tag/v1.1.0">Code and verification files</a>
+      <a href="triangle-senders-author-revision.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25440682">Zenodo archive</a>
+      <a href="https://github.com/Wangzhonghan311/triangle-senders/releases/tag/v1.1.1">Source and checksums</a>
+      <a href="https://github.com/Wangzhonghan311/triangle-senders/tree/c0d1a04adcfa9bac0fb348975f199b0bf391b01f">Lean 4</a>
+      <a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000300&amp;version=1">Palomar record</a>
     </nav>
   </header>
   <section aria-labelledby="abstract">
     <h2 id="abstract">Abstract</h2>
     <p>A positive signal sender for triangles is a graph in which one can colour the edges red and blue without creating a monochromatic triangle, but two specified edges always receive the same colour. We prove that in every K₄-free graph of order at most 18, any two distinct edges can be given different colours while avoiding monochromatic triangles. Thus a K₄-free positive signal sender has at least 19 vertices, even for adjacent edges. A certificate of colourings on nine vertices reduces the proof to seven exceptional graphs.</p>
   </section>
-  <section aria-labelledby="citation">
-    <h2 id="citation">Citation</h2>
-    <p>Wang, Z. (2026). <cite>Positive signal senders for triangles in graphs without four-cliques</cite> (Version 1.1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25117309">10.5281/zenodo.25117309</a>.</p>
-  </section>
   <section aria-labelledby="contributions">
     <h2 id="contributions">Contributions</h2>
-    <p>AI systems assisted with proof development, implementation and testing. Codex drafted this manuscript. The computational evidence accompanies this preprint. It has not been peer reviewed.</p>
+    <p>Zhonghan Wang directed the investigation and checked the proof of the 19-vertex lower bound, including the colouring argument and the seven exceptional graphs. He takes responsibility for the results. OpenAI Codex assisted with proof development, implementation and testing, and drafted the manuscript.</p>
   </section>
+  <section>
+    <h2>Verification</h2>
+    <p>The formalization covers the 19-vertex lower bound and the six-copy construction.</p>
+    <p>This preprint has not been peer reviewed. The 20 December 2026 revision clarifies attribution and leaves the mathematics unchanged.</p>
+  </section>
+  <section aria-labelledby="citation">
+    <h2 id="citation">Citation</h2>
+    <p>Wang, Z. (2026). <cite>Positive signal senders for triangles in graphs without four-cliques</cite> (Version 1.1.1). Zenodo. <a href="https://doi.org/10.5281/zenodo.25440682">10.5281/zenodo.25440682</a>.</p>
+  </section>
+
 </main>
 </body>
 </html>
