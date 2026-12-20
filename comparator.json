@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BlockHistograms.likelihood",
+    "BlockHistograms.orthogonality",
+    "BlockHistograms.total_mass",
+    "BlockHistograms.chiSq_exact",
+    "BlockHistograms.mass_nonneg",
+    "BlockHistograms.kl_bound",
+    "BlockHistograms.cube_pure",
+    "BlockHistograms.cube_kl_bound"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

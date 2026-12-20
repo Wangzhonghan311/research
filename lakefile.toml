@@ -1,0 +1,14 @@
+name = "unlinked0001"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "4ff82958b7858075a295783dd7afde928a214438"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Challenge"

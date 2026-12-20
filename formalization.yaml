@@ -1,0 +1,92 @@
+version: v0.4
+project:
+  name: Exact likelihood and information for unlinked block histograms
+  description: When a data release retains each block histogram but loses the links between rows,
+    how much information about a parity interaction survives? For a batch of b independent rows
+    under a pure parity perturbation of the uniform law, the likelihood of the complete tables
+    has an orthogonal polynomial expansion. The squared norm at degree m is the binomial coefficient
+    C(b,m) raised to 2−k, where k counts blocks touched by the interaction. This gives an exact
+    Pearson divergence and an explicit KL upper bound proportional to t² b^(2−k) for |t| at most
+    one half. All released tables, including untouched blocks, are retained in the calculation.
+  authors:
+  - Zhonghan Wang
+  responsible_maintainers:
+  - Zhonghan Wang
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.ST
+  - cs.IT
+  msc2020:
+  - 62B10
+  - 62B05
+sources:
+- title: Estimating Joint Queries from Unlinked Block Histograms
+  type: paper
+  authors:
+  - Zhonghan Wang
+  location: https://doi.org/10.5281/zenodo.25441120
+  relationship: formalizes
+  note: Signed version 1.3.1, Proposition 3.1, equations (5) and (6) and the following KL bound.
+    The finite alphabet formulation includes the binary pure parity model. The preprint retains
+    its own rights and is not redistributed here.
+status:
+  scope: One-batch likelihood and information on a pure interaction family. The proof includes
+    arbitrary binary block widths and supports meeting at least one block. It does not cover
+    minimax risk over mixtures, asymptotic experiments or multiple batches.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: manual
+    tool_setup: Zhonghan Wang directed the research, set the verification objectives and commissioned
+      this formalization.
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean proof design, implementation, checks against the paper, local compilation
+      and preparation of the submission files.
+  notes: The proof module is self-contained over Mathlib. The separate Challenge file contains
+    only statement placeholders and their supporting definitions.
+review:
+  status: self-assessed
+  notes: The submission was checked locally against the cited results, rebuilt with Lean, compared
+    with the Challenge and checked by con-ron. This assessment concerns the formalization alone.
+alignment:
+  namespace: BlockHistograms
+  statements:
+  - source: Equation (5), expansion of the likelihood on all feasible tables
+    lean: BlockHistograms.likelihood
+    module: Solution
+    status: proved
+  - source: Equation (6), orthogonality and exact moment of each degree
+    lean: BlockHistograms.orthogonality
+    module: Solution
+    status: proved
+  - source: Normalization of the finite table weights
+    lean: BlockHistograms.total_mass
+    module: Solution
+    status: proved
+  - source: Equation (6), finite Pearson divergence formula
+    lean: BlockHistograms.chiSq_exact
+    module: Solution
+    status: proved
+  - source: Nonnegative table masses for absolute tilt at most one
+    lean: BlockHistograms.mass_nonneg
+    module: Solution
+    status: proved
+  - source: Proposition 3.1, finite KL bound with the stated constant
+    lean: BlockHistograms.kl_bound
+    module: Solution
+    status: proved
+  - source: Balanced active signs and inactive factors for binary parities
+    lean: BlockHistograms.cube_pure
+    module: Solution
+    status: proved
+  - source: KL bound with the binary support size in the constant
+    lean: BlockHistograms.cube_kl_bound
+    module: Solution
+    status: proved
