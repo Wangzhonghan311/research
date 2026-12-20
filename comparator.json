@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BanditOT.boundedTestKL",
+    "BanditOT.occupancy_sum",
+    "BanditOT.aggregate_lower",
+    "BanditOT.located_lower",
+    "BanditOT.aggregate_power",
+    "BanditOT.located_power",
+    "BanditOT.exponent_gap",
+    "BanditOT.exact_comparator",
+    "BanditOT.tent_regret_power",
+    "BanditOT.coupling_regret_power"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

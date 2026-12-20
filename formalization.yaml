@@ -1,0 +1,109 @@
+version: v0.4
+project:
+  name: Deleted-row information bounds and finite-horizon regret for two feedback models
+  description: How does observing the location of a sampled cost change the information available
+    about a hidden assignment? For fixed marginals under stated envelope, alignment and transcript
+    KL hypotheses, the aggregate and located experiments yield different lower bounds on expected
+    regret. For positive dimension d and regularity parameter α, the horizon exponents are 1−α/(3d+2α)
+    and 1−α/(2d+2α), respectively. The proof treats collisions between hidden labels, constructs
+    an optimal fixed comparator from permutation witnesses, and converts a common deleted-row
+    divergence budget into a bound for a deterministic choice of labels. These are conditional
+    lower bounds. Matching upper rates and a construction of the Gaussian transcript laws are
+    outside the formal claim.
+  authors:
+  - Zhonghan Wang
+  responsible_maintainers:
+  - Zhonghan Wang
+  license: Apache-2.0
+classification:
+  arxiv:
+  - cs.LG
+  - math.ST
+  msc2020:
+  - 68Q32
+  - 62L05
+  - 62B10
+sources:
+- title: When Is Bandit Optimal Transport Learnable? Smoothness and Feedback under Fixed Marginals
+  type: paper
+  authors:
+  - Zhonghan Wang
+  location: https://doi.org/10.5281/zenodo.25440950
+  relationship: formalizes
+  note: Version 1.0.1, appendix on information lower bounds and the Hölder comparison. This is
+    a formalization of the lower-bound argument with explicit hypotheses, extended from the earlier
+    mean KL supplement.
+related_formalizations:
+- id: https://github.com/Wangzhonghan311/research/blob/6659e188a53add7f49f6332722e2053be82016f3/formalization/DeletedRow.lean
+  relationship: builds-on
+  note: Ports the earlier row-budget lemmas by Zhonghan Wang and extends them to tests of transcript
+    laws, an optimal comparator, and regret lower bounds.
+status:
+  scope: The finite-horizon lower bound compares a measurable policy with a best fixed coupling.
+    It assumes pointwise envelopes, alignment witnesses for permutations and Gaussian transcript
+    KL identities. Concrete tent construction and matching upper bounds remain outside this development.
+    The exponent comparison concerns the lower bounds only.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: manual
+    tool_setup: Zhonghan Wang directed the research, set the verification objectives and commissioned
+      this formalization.
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean proof design, implementation, checks against the paper, local compilation
+      and preparation of the submission files.
+  notes: The proof module is self-contained over Mathlib. The separate Challenge file contains
+    only statement placeholders and their supporting definitions.
+review:
+  status: self-assessed
+  notes: The submission was checked locally against the cited results, rebuilt with Lean, compared
+    with the Challenge and checked by con-ron. This assessment concerns the formalization alone.
+alignment:
+  namespace: BanditOT
+  statements:
+  - source: KL bound for a measurable test with values in the unit interval
+    lean: BanditOT.boundedTestKL
+    module: Solution
+    status: proved
+  - source: Total number of occupied columns over all assignments
+    lean: BanditOT.occupancy_sum
+    module: Solution
+    status: proved
+  - source: Finite deterministic-instance lower bound with squared aggregate probes
+    lean: BanditOT.aggregate_lower
+    module: Solution
+    status: proved
+  - source: Finite deterministic-instance lower bound with located information charges
+    lean: BanditOT.located_lower
+    module: Solution
+    status: proved
+  - source: Rounded grid with feedback exponent three
+    lean: BanditOT.aggregate_power
+    module: Solution
+    status: proved
+  - source: Rounded grid with feedback exponent two
+    lean: BanditOT.located_power
+    module: Solution
+    status: proved
+  - source: Difference and strict ordering of the lower exponents
+    lean: BanditOT.exponent_gap
+    module: Solution
+    status: proved
+  - source: Optimal comparator under column budgets and permutation feasibility
+    lean: BanditOT.exact_comparator
+    module: Solution
+    status: proved
+  - source: Conditional finite-horizon expected regret against an optimal action
+    lean: BanditOT.tent_regret_power
+    module: Solution
+    status: proved
+  - source: Fixed marginals, two integrated charges and expected regret against a best coupling
+    lean: BanditOT.coupling_regret_power
+    module: Solution
+    status: proved
