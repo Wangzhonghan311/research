@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recovering a Jacobi ordering from one coefficient of a critical energy | Zhonghan Wang</title>
+  <meta name="description" content="Consider a Jacobi matrix approaching a diagonal matrix as two eigenvalues coalesce at opposite ends of the path. We single out the nearby saddle of the sum of squared off-diagonal entries, counted once per edge. Given the unordered set of m remaining eigenvalues, what can a single coefficient of the critical value tell us about their order? In a normalized collision parameter, the coefficient of degree d+1 generically determines exactly the two strings of length min(d, ⌊m/2⌋) read inwards from the ends, up to exchanging the strings. In particular, each sufficiently high coefficient separately determines the order up to reversal. We prove this by sending selected eigenvalues to infinity and computing a pole whose leading coefficient contains a Catalan number. The resulting orders of contact give an exact discriminant valuation for a local factor and a finite test for the global implicit equation. For four vertices we reconstruct this equation and certify its weight 54 and degree 24 in the energy.">
+  <meta name="citation_title" content="Recovering a Jacobi ordering from one coefficient of a critical energy">
+  <meta name="citation_author" content="Zhonghan Wang">
+  <meta name="citation_publication_date" content="2026/12/23">
+  <meta name="citation_doi" content="10.5281/zenodo.25570163">
+  <meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/jacobi-ordering/jacobi-ordering.pdf">
+  <meta name="citation_language" content="en">
+  <link rel="canonical" href="https://wangzhonghan311.github.io/research/jacobi-ordering/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Recovering a Jacobi ordering from one coefficient of a critical energy",
+  "headline": "Recovering a Jacobi ordering from one coefficient of a critical energy",
+  "author": {
+    "@type": "Person",
+    "name": "Zhonghan Wang",
+    "sameAs": "https://orcid.org/0009-0005-0318-3804"
+  },
+  "datePublished": "2026-12-23",
+  "sameAs": "https://doi.org/10.5281/zenodo.25570163",
+  "version": "1.0.0",
+  "description": "Consider a Jacobi matrix approaching a diagonal matrix as two eigenvalues coalesce at opposite ends of the path. We single out the nearby saddle of the sum of squared off-diagonal entries, counted once per edge. Given the unordered set of m remaining eigenvalues, what can a single coefficient of the critical value tell us about their order? In a normalized collision parameter, the coefficient of degree d+1 generically determines exactly the two strings of length min(d, ⌊m/2⌋) read inwards from the ends, up to exchanging the strings. In particular, each sufficiently high coefficient separately determines the order up to reversal. We prove this by sending selected eigenvalues to infinity and computing a pole whose leading coefficient contains a Catalan number. The resulting orders of contact give an exact discriminant valuation for a local factor and a finite test for the global implicit equation. For four vertices we reconstruct this equation and certify its weight 54 and degree 24 in the energy.",
+  "url": "https://wangzhonghan311.github.io/research/jacobi-ordering/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://wangzhonghan311.github.io/research/jacobi-ordering/jacobi-ordering.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "abstract": "Consider a Jacobi matrix approaching a diagonal matrix as two eigenvalues coalesce at opposite ends of the path. We single out the nearby saddle of the sum of squared off-diagonal entries, counted once per edge. Given the unordered set of m remaining eigenvalues, what can a single coefficient of the critical value tell us about their order? In a normalized collision parameter, the coefficient of degree d+1 generically determines exactly the two strings of length min(d, ⌊m/2⌋) read inwards from the ends, up to exchanging the strings. In particular, each sufficiently high coefficient separately determines the order up to reversal. We prove this by sending selected eigenvalues to infinity and computing a pole whose leading coefficient contains a Catalan number. The resulting orders of contact give an exact discriminant valuation for a local factor and a finite test for the global implicit equation. For four vertices we reconstruct this equation and certify its weight 54 and degree 24 in the energy.",
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+  </script>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ink: #172333;
+      --accent: #125b99;
+      --line: #dbe3ec;
+      --paper: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9eef5;
+        --accent: #8fc5ff;
+        --line: #334154;
+        --paper: #141c27;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 4vw, 26px) 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(1.85rem, 5vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.28rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 20px;
+    }
+    h1 { font-family: Georgia,serif; font-weight: 500; letter-spacing: -.025em; text-wrap: balance; }
+    header { margin-bottom: 20px; padding-bottom: 20px; }
+    h2 { margin: 20px 0 6px; }
+    p { margin: 6px 0; overflow-wrap: anywhere; }
+    .links { margin-top: 12px; }
+    .links a:first-child { font-weight: 650; }
+    @media(max-width: 570px) { .links { gap: 8px 16px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../#other-preprints">Zhonghan Wang · Research</a>
+    <h1>Recovering a Jacobi ordering from one coefficient of a critical energy</h1>
+    <p><strong>Zhonghan Wang</strong> · Preprint v1.0.0</p>
+    <nav class="links" aria-label="Paper and materials">
+      <a href="jacobi-ordering.pdf">Paper PDF</a>
+      <a href="https://doi.org/10.5281/zenodo.25570163">Zenodo archive</a>
+      <a href="https://github.com/Wangzhonghan311/jacobi-ordering/releases/tag/v1.0.0">Code and source</a>
+      <a href="https://aixiv.online/abs/2612.09655">aiXiv</a>
+    </nav>
+  </header>
+  <section><h2>Abstract</h2><p>Consider a Jacobi matrix approaching a diagonal matrix as two eigenvalues coalesce at opposite ends of the path. We single out the nearby saddle of the sum of squared off-diagonal entries, counted once per edge. Given the unordered set of m remaining eigenvalues, what can a single coefficient of the critical value tell us about their order? In a normalized collision parameter, the coefficient of degree d+1 generically determines exactly the two strings of length min(d, ⌊m/2⌋) read inwards from the ends, up to exchanging the strings. In particular, each sufficiently high coefficient separately determines the order up to reversal. We prove this by sending selected eigenvalues to infinity and computing a pole whose leading coefficient contains a Catalan number. The resulting orders of contact give an exact discriminant valuation for a local factor and a finite test for the global implicit equation. For four vertices we reconstruct this equation and certify its weight 54 and degree 24 in the energy.</p></section>
+  <section><h2>Companion paper</h2><p><a href="../jacobi-event-degrees/">Algebraic degrees of connectivity changes on isospectral Jacobi paths</a></p></section>
+  <section><h2>Author contributions and AI use</h2><p>Zhonghan Wang directed the research, set the objectives and verification criteria, reviewed the arguments and results, and takes responsibility for the paper. OpenAI ChatGPT and Codex assisted with proof development and verification, literature checks, programming, computational verification and drafting. Google Gemini provided a separate review of selected mathematical arguments.</p></section>
+  <section><h2>Licenses</h2><p>Article, source text and certificate data · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original code · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p></section>
+  <section><h2>Citation</h2>
+    <p>Wang, Z. (2026). <cite>Recovering a Jacobi ordering from one coefficient of a critical energy</cite> (Version 1.0.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25570163">https://doi.org/10.5281/zenodo.25570163</a></p></section>
+</main>
+</body>
+</html>
