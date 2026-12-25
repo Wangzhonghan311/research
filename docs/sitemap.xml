@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wangzhonghan311.github.io/research/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/sniep5/</loc>
@@ -94,4 +94,12 @@
   <url><loc>https://wangzhonghan311.github.io/research/jacobi-event-degrees/jacobi-event-degrees.pdf</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://wangzhonghan311.github.io/research/jacobi-ordering/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://wangzhonghan311.github.io/research/jacobi-ordering/jacobi-ordering.pdf</loc><lastmod>2026-12-23</lastmod></url>
+  <url>
+    <loc>https://wangzhonghan311.github.io/research/lonely-runner-height/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://wangzhonghan311.github.io/research/lonely-runner-height/lonely-runner-height.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
 </urlset>
