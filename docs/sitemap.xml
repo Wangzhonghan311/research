@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wangzhonghan311.github.io/research/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/sniep5/</loc>
@@ -101,5 +101,13 @@
   <url>
     <loc>https://wangzhonghan311.github.io/research/lonely-runner-height/lonely-runner-height.pdf</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://wangzhonghan311.github.io/research/minimum-dissipation/</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://wangzhonghan311.github.io/research/minimum-dissipation/minimum-dissipation.pdf</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
