@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification | Zhonghan Wang</title>
+<meta name="description" content="One teacher action per visited history suffices for a horizon-independent imitation bound with clean labels. Known replacement noise changes the cost under misspecification.">
+<meta name="citation_title" content="Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification">
+<meta name="citation_author" content="Zhonghan Wang">
+<meta name="citation_pdf_url" content="https://wangzhonghan311.github.io/research/one-action-imitation/one-action-imitation.pdf">
+<meta name="citation_publication_date" content="2026/12/27">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="imitation learning, misspecification, Hellinger distance, replacement noise, population recovery">
+<meta name="citation_doi" content="10.5281/zenodo.25665848">
+<link rel="canonical" href="https://wangzhonghan311.github.io/research/one-action-imitation/">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification",
+  "headline": "Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification",
+  "author": {
+    "@type": "Person",
+    "name": "Zhonghan Wang",
+    "sameAs": "https://orcid.org/0009-0005-0318-3804"
+  },
+  "inLanguage": "en",
+  "datePublished": "2026-12-27",
+  "version": "3.1",
+  "url": "https://wangzhonghan311.github.io/research/one-action-imitation/",
+  "sameAs": [
+    "https://github.com/Wangzhonghan311/one-action-imitation/releases/tag/v3.1",
+    "https://doi.org/10.5281/zenodo.25665848"
+  ],
+  "abstract": "A learner runs a student for a full episode and receives one independent teacher action at each history the student visited. Can it imitate a teacher that provides neither trajectories nor action probabilities? We answer this question for a finite class of M policies, allowing the teacher to lie outside the class. With clean labels, after T episodes we return a single candidate with squared Hellinger loss O(D* + log(M/δ)/T) with probability at least 1 − δ. Here D* is the smallest loss between a candidate’s trajectory law and the teacher’s. The bound is independent of the horizon H. For a known replacement channel of rate η ≤ 1/2, polynomially many episodes suffice if the class contains the teacher. Allowing misspecification raises the worst-case cost to exp(Θ((ηH)^(1/3))) as ηH grows, for fixed M ≥ 2, small fixed error and failure probability, and a sufficiently large fixed approximation factor. We show how limiting the noise on rare actions can eliminate this dependence on H.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://wangzhonghan311.github.io/research/one-action-imitation/one-action-imitation.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "identifier": "10.5281/zenodo.25665848"
+}</script>
+<style>
+    :root {
+      color-scheme: light dark;
+      --ink: #172333;
+      --accent: #125b99;
+      --line: #dbe3ec;
+      --paper: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9eef5;
+        --accent: #8fc5ff;
+        --line: #334154;
+        --paper: #141c27;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 4vw, 26px) 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(1.85rem, 5vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.28rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 20px;
+    }
+    h1 { font-family: Georgia,serif; font-weight: 500; letter-spacing: -.025em; text-wrap: balance; }
+    header { margin-bottom: 20px; padding-bottom: 20px; }
+    h2 { margin: 20px 0 6px; }
+    p { margin: 6px 0; overflow-wrap: anywhere; }
+    .links { margin-top: 12px; }
+    .links a:first-child { font-weight: 650; }
+    @media(max-width: 570px) { .links { gap: 8px 16px; } }
+  </style>
+</head>
+<body>
+<main>
+<header>
+<a href="../#other-preprints">Zhonghan Wang · Research</a>
+<h1>Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification</h1>
+<p><strong><a href="https://orcid.org/0009-0005-0318-3804">Zhonghan Wang</a></strong> · Preprint v3.1 · 27 December 2026</p>
+<nav class="links" aria-label="Paper and materials"><a href="one-action-imitation.pdf">Paper PDF</a>
+<a href="https://github.com/Wangzhonghan311/one-action-imitation/releases/tag/v3.1">Code and source</a>
+<a href="https://doi.org/10.5281/zenodo.25665848">Zenodo</a>
+<a href="https://github.com/Wangzhonghan311/one-action-imitation/tree/v3.1/experiments/short">Short-tree experiments</a></nav>
+</header>
+<section><h2>Abstract</h2><p>A learner runs a student for a full episode and receives one independent teacher action at each history the student visited. Can it imitate a teacher that provides neither trajectories nor action probabilities? We answer this question for a finite class of M policies, allowing the teacher to lie outside the class. With clean labels, after T episodes we return a single candidate with squared Hellinger loss O(D* + log(M/δ)/T) with probability at least 1 − δ. Here D* is the smallest loss between a candidate’s trajectory law and the teacher’s. The bound is independent of the horizon H. For a known replacement channel of rate η ≤ 1/2, polynomially many episodes suffice if the class contains the teacher. Allowing misspecification raises the worst-case cost to exp(Θ((ηH)^(1/3))) as ηH grows, for fixed M ≥ 2, small fixed error and failure probability, and a sufficiently large fixed approximation factor. We show how limiting the noise on rare actions can eliminate this dependence on H.</p></section>
+<section><h2>What the experiments test</h2><p>The unrestricted noisy upper bound uses an approximation factor of at least 4,000. The practical comparisons concern short synthetic binary trees and the signed rule. The zero-step ablation is a retrospective diagnostic. At 200 episodes the ablation changed 73 of 86,016 final selections. These experiments do not evaluate the arc construction or neural network training.</p><p>At that budget, mean excess trajectory loss was 0.18654 with the signed rule, 0.18668 at zero step size and 0.00254 with the plug-in baseline. Appendix H reports the complete comparison. The <a href="https://github.com/Wangzhonghan311/one-action-imitation/blob/v3.1/experiments/short/zero_step.py">replay script</a> checks every original signed decision before comparing the two step sizes.</p></section>
+<section><h2>Author contributions and AI use</h2><p>Zhonghan Wang directed the research, set the objectives and verification criteria, reviewed the mathematical arguments and results, and takes responsibility for this work. Generative AI assisted extensively with developing the question, constructing examples, deriving and checking proofs, reviewing the literature, designing the experiments, writing and running the code, analyzing results, and drafting the text, figure and tables. A second model family checked earlier versions for counterexamples and proof gaps. Checks included rederivations, comparisons with cited results, independent finite calculations and deterministic replays. The experiments use explicit simulators and require no generative model.</p></section>
+<section><h2>Citation</h2><p>Wang, Z. (2026). <cite>Imitation Learning from One Teacher Action per History: The Statistical Price of Misspecification</cite> (Version 3.1) [Preprint]. <a href="https://doi.org/10.5281/zenodo.25665848">https://doi.org/10.5281/zenodo.25665848</a></p>
+<p>Paper, original data and documentation · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original programs · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p></section>
+</main></body></html>
