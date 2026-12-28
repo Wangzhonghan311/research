@@ -10,7 +10,7 @@
 <meta name="citation_publication_date" content="2026/12/28">
 <meta name="citation_language" content="en">
 <meta name="citation_keywords" content="prefix discrepancy, vector balancing, scheduling, flow time">
-<meta name="citation_doi" content="10.5281/zenodo.25709439">
+<meta name="citation_doi" content="10.5281/zenodo.25714016">
 <link rel="canonical" href="https://wangzhonghan311.github.io/research/weighted-edge-prefix/">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -24,20 +24,20 @@
   },
   "inLanguage": "en",
   "datePublished": "2026-12-28",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "url": "https://wangzhonghan311.github.io/research/weighted-edge-prefix/",
   "sameAs": [
-    "https://github.com/Wangzhonghan311/weighted-edge-prefix/releases/tag/v2.0.0",
-    "https://doi.org/10.5281/zenodo.25709439"
+    "https://github.com/Wangzhonghan311/weighted-edge-prefix/releases/tag/v2.0.1",
+    "https://doi.org/10.5281/zenodo.25714016"
   ],
-  "abstract": "For every prescribed finite sequence of real vectors with at most two nonzero entries per vector and ℓ₁ norm at most one, a single signing bounds the absolute value of every coordinate of every prefix by 3 × 2³²⁰. The bound is independent of dimension and length. For weighted edges with opposite signs and endpoint magnitudes at most 1/2, the prefix bound is 2³²⁰ and the same signing bounds every contiguous interval by 2³²¹. A finite distribution supplies the branching step in a proof using real prices on a binary tree. The Lean 4 supplement proves the weighted-edge theorem and the general two-sparse prefix bound. The scheduling applications are mathematical arguments outside the formalization. Liu and Reis also establish the constant bound in Two-sparse prefix Beck–Fiala (Hexagon 2612.09576v1), published before this revision. We give a proof based on a real-price inequality and supply the Lean source.",
+  "abstract": "For every prescribed finite sequence of real vectors with at most two nonzero entries per vector and ℓ₁ norm at most one, we prove that a single signing bounds the absolute value of every coordinate of every prefix by 3 × 2³²⁰. The bound is independent of both dimension and length. For weighted edges with opposite signs and endpoint magnitudes at most 1/2, the bound is 2³²⁰. We prove a stronger inequality for arbitrary real prices on a binary tree. A finite probability distribution supplies the branching step. A sequence of radius tests separates charges across rounds, so that one row motion need not be paid for at every scale. We derive consequences for two flow-time relaxations by mathematical reductions outside the formalization. The accompanying Lean 4 development proves the weighted-edge theorem and the general two-sparse prefix bound.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "encoding": {
     "@type": "MediaObject",
     "contentUrl": "https://wangzhonghan311.github.io/research/weighted-edge-prefix/two-sparse-prefix.pdf",
     "encodingFormat": "application/pdf"
   },
-  "identifier": "10.5281/zenodo.25709439"
+  "identifier": "10.5281/zenodo.25714016"
 }</script>
 <style>
     :root {
@@ -119,17 +119,17 @@
 <header>
 <a href="../#other-preprints">Zhonghan Wang · Research</a>
 <h1>A constant bound for two-sparse prefix discrepancy</h1>
-<p><strong><a href="https://orcid.org/0009-0005-0318-3804">Zhonghan Wang</a></strong> · Preprint v2.0.0 · 28 December 2026</p>
+<p><strong><a href="https://orcid.org/0009-0005-0318-3804">Zhonghan Wang</a></strong> · Preprint v2.0.1 · 28 December 2026</p>
 <nav class="links" aria-label="Paper and materials"><a href="two-sparse-prefix.pdf">Paper PDF</a>
-<a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/releases/tag/v2.0.0">Code and source</a>
-<a href="https://doi.org/10.5281/zenodo.25709439">Zenodo</a>
+<a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/releases/tag/v2.0.1">Code and source</a>
+<a href="https://doi.org/10.5281/zenodo.25714016">Zenodo</a>
 <a href="two-sparse-lean-v2.zip">Lean 4 proof</a></nav>
 </header>
-<section><h2>Abstract</h2><p>For every prescribed finite sequence of real vectors with at most two nonzero entries per vector and ℓ₁ norm at most one, a single signing bounds the absolute value of every coordinate of every prefix by 3 × 2³²⁰. The bound is independent of dimension and length. For weighted edges with opposite signs and endpoint magnitudes at most 1/2, the prefix bound is 2³²⁰ and the same signing bounds every contiguous interval by 2³²¹. A finite distribution supplies the branching step in a proof using real prices on a binary tree. The Lean 4 supplement proves the weighted-edge theorem and the general two-sparse prefix bound. The scheduling applications are mathematical arguments outside the formalization. Liu and Reis also establish the constant bound in Two-sparse prefix Beck–Fiala (Hexagon 2612.09576v1), published before this revision. We give a proof based on a real-price inequality and supply the Lean source.</p></section>
-<section><h2>Proof and reproducibility</h2><p>Start with <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.0/Lean/Original.lean">the theorem with explicit signs</a> and <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.0/Lean/SparseMain.lean">the two-sparse corollary</a>. The <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.0/Lean/README.md">rebuild instructions</a> cover the Lean 4.34.1 proof and its axiom audit. The result is existential.</p></section>
-<section><h2>Related work</h2><p><a href="https://hexagonmath.org/2612.09576v1">Siyue Liu and Victor Reis, Two-sparse prefix Beck–Fiala</a>, Theorem 1 and Corollary 4, appeared before this revision. The two normalizations are equivalent up to a factor of two.</p></section>
-<section><h2>Version history</h2><p>Version 2 replaces the <a href="https://doi.org/10.5281/zenodo.25672851">cube-root logarithmic bound of 27 December 2026</a> with a constant. The first version remains available under its original title.</p></section>
+<section><h2>Abstract</h2><p>For every prescribed finite sequence of real vectors with at most two nonzero entries per vector and ℓ₁ norm at most one, we prove that a single signing bounds the absolute value of every coordinate of every prefix by 3 × 2³²⁰. The bound is independent of both dimension and length. For weighted edges with opposite signs and endpoint magnitudes at most 1/2, the bound is 2³²⁰. We prove a stronger inequality for arbitrary real prices on a binary tree. A finite probability distribution supplies the branching step. A sequence of radius tests separates charges across rounds, so that one row motion need not be paid for at every scale. We derive consequences for two flow-time relaxations by mathematical reductions outside the formalization. The accompanying Lean 4 development proves the weighted-edge theorem and the general two-sparse prefix bound.</p></section>
+<section><h2>Proof and reproducibility</h2><p>Start with <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.1/Lean/Original.lean">the theorem with explicit signs</a> and <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.1/Lean/SparseMain.lean">the two-sparse corollary</a>. The <a href="https://github.com/Wangzhonghan311/weighted-edge-prefix/blob/v2.0.1/Lean/README.md">rebuild instructions</a> cover the Lean 4.34.1 proof and its axiom audit. The result is existential.</p></section>
+<section><h2>Concurrent work</h2><p>The proof and Lean formalization were completed independently before we learned of the <a href="https://hexagonmath.org/abs/2612.09576v1">concurrent work of Liu and Reis</a>. Page 24 compares the proofs. No claim of priority is made.</p></section>
+<section><h2>Version history</h2><p>Version 2.0.1 revises the abstract and the discussion of concurrent work. The theorems, proofs and Lean supplement are unchanged from <a href="https://doi.org/10.5281/zenodo.25709439">v2.0.0</a>.</p><p>Version 2 replaces the <a href="https://doi.org/10.5281/zenodo.25672851">cube-root logarithmic bound of 27 December 2026</a> with a constant. The first version remains available under its original title.</p></section>
 <section><h2>Author contributions and AI use</h2><p>Zhonghan Wang directed the research, specified the problem and the verification criteria, and takes responsibility for this paper. ChatGPT assisted with the mathematical arguments, literature comparisons, manuscript preparation and Lean formalization. A separate AI system reviewed an earlier draft of the mathematical argument.</p></section>
-<section><h2>Citation</h2><p>Wang, Z. (2026). <cite>A constant bound for two-sparse prefix discrepancy</cite> (Version 2.0.0) [Preprint]. <a href="https://doi.org/10.5281/zenodo.25709439">https://doi.org/10.5281/zenodo.25709439</a></p>
+<section><h2>Citation</h2><p>Wang, Z. (2026). <cite>A constant bound for two-sparse prefix discrepancy</cite> (Version 2.0.1) [Preprint]. <a href="https://doi.org/10.5281/zenodo.25714016">https://doi.org/10.5281/zenodo.25714016</a></p>
 <p>Paper and LaTeX source · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Original programs · <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p></section>
 </main></body></html>
