@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wangzhonghan311.github.io/research/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/sniep5/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/sniep5/SNIEP5_Fixed_Trace_Preprint_v3.0.0.pdf</loc>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/torsion-multiplier/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/torsion-multiplier/counterexample.pdf</loc>
@@ -64,7 +64,7 @@
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/attention-rank/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/attention-rank/attention-rank.pdf</loc>
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/stress-free-convection/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/stress-free-convection/stress-free-convection.pdf</loc>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/prefix-factorizations/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/prefix-factorizations/prefix-factorizations.pdf</loc>
@@ -126,4 +126,6 @@
     <loc>https://wangzhonghan311.github.io/research/weighted-edge-prefix/two-sparse-prefix.pdf</loc>
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url><loc>https://wangzhonghan311.github.io/research/unlinked-block-histograms/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/unlinked-block-histograms/unlinked-block-histograms.pdf</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
