@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wangzhonghan311.github.io/research/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://wangzhonghan311.github.io/research/sniep5/</loc>
@@ -138,4 +138,19 @@
   <url><loc>https://wangzhonghan311.github.io/research/five-pairings/five-pairings.pdf</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://wangzhonghan311.github.io/research/unit-star-spectra/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://wangzhonghan311.github.io/research/unit-star-spectra/unit-star-spectra.pdf</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/thermal-transport/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/window-laws/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/window-laws/window-laws.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/gibbs-covariance/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/gibbs-covariance/gibbs-covariance.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/bath-friction/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/bath-friction/bath-friction.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/phonon-thresholds/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/phonon-thresholds/phonon-thresholds.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/gibbs-tails/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/gibbs-tails/gibbs-tails.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/renewal-chain/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/renewal-chain/renewal-chain.pdf</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/binary-masses/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://wangzhonghan311.github.io/research/binary-masses/binary-masses.pdf</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>

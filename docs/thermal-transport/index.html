@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transport and equilibrium | Zhonghan Wang</title>
+<meta name="description" content="Seven preprints on transport, equilibrium fluctuations and the microscopic information needed to predict a macroscopic response.">
+<link rel="canonical" href="https://wangzhonghan311.github.io/research/thermal-transport/">
+
+<style>
+    :root {
+      color-scheme: light dark;
+      --ink: #172333;
+      --accent: #125b99;
+      --line: #dbe3ec;
+      --paper: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e9eef5;
+        --accent: #8fc5ff;
+        --line: #334154;
+        --paper: #141c27;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: clamp(24px, 6vw, 58px) clamp(18px, 4vw, 26px) 64px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 26px;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(1.85rem, 5vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.035em;
+    }
+
+    h2 {
+      margin: 32px 0 12px;
+      font-size: 1.28rem;
+      line-height: 1.4;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      margin-top: 20px;
+    }
+    h1 { font-family: Georgia,serif; font-weight: 500; letter-spacing: -.025em; text-wrap: balance; }
+    header { margin-bottom: 20px; padding-bottom: 20px; }
+    h2 { margin: 20px 0 6px; }
+    p { margin: 6px 0; overflow-wrap: anywhere; }
+    .links { margin-top: 12px; }
+    .links a:first-child { font-weight: 650; }
+    @media(max-width: 570px) { .links { gap: 8px 16px; } }
+
+ body{font-size:17px}a{text-underline-offset:.18em}
+ main{width:min(820px,calc(100% - 40px));margin:0 auto;padding:44px 0 56px}
+ header{padding-bottom:24px;margin-bottom:24px}
+ h1{font-size:clamp(2rem,5vw,2.85rem);line-height:1.12;margin:24px 0 16px}
+ h2{font-size:1.15rem;line-height:1.4}
+ article{border-bottom:1px solid var(--line);padding:0 0 24px;margin:0 0 18px}
+ article h2{font:normal 1.52rem/1.24 Georgia,serif;letter-spacing:-.02em}
+ article h2 a{color:var(--ink)}.links,.by{font-size:.96rem}
+ @media(max-width:570px){main{padding-top:22px;width:calc(100% - 34px)}body{font-size:16px}.links{gap:8px 15px}}
+</style></head>
+<body><main><header><a href="../#other-preprints">Zhonghan Wang · Research</a>
+<h1>Transport and equilibrium</h1>
+<p class="by">Zhonghan Wang · 30 December 2026 · Version 1.0.0</p>
+<p>Seven preprints on transport, equilibrium fluctuations and the microscopic information needed to predict a macroscopic response. These AI-assisted manuscripts have not been peer reviewed.</p>
+<nav class="links"><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/releases/tag/v1.0.0">Download the collection</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes">Sources and calculations</a></nav></header><article><h2><a href="../window-laws/">Sharp window lengths for the energy-current response of disordered XX chains</a></h2>
+ <p>How many neighboring bonds must be observed to predict an equilibrium current response? For an XX chain at inverse temperature 1/32, the leading window length is determined by the specified broadening and relative tolerance. Two positive bond values suffice for the obstruction, even when the underlying finite-state laws each mix exponentially.</p><nav class="links"><a href="../window-laws/window-laws.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/window-laws">Source and checks</a></nav></article>
+<article><h2><a href="../gibbs-covariance/">Thermal covariance bounds for sparse observables on arbitrary quantum spin graphs</a></h2>
+ <p>A volume-independent lower bound on thermal covariance extends to quantum spin systems on arbitrary interaction graphs. The allowed interaction terms can have unbounded range and size when their weighted strength per site is controlled.</p><nav class="links"><a href="../gibbs-covariance/gibbs-covariance.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/gibbs-covariance">Source and checks</a></nav></article>
+<article><h2><a href="../bath-friction/">Optimal bath friction for an anharmonic oscillator pair at every positive temperature</a></h2>
+ <p>For two harmonically pinned masses with a sinusoidally perturbed quadratic spring, the conductance has one peak as the common bath friction varies. A single equilibrium curvature average selects a friction achieving at least 97.97% of the optimal conductance at every positive temperature.</p><nav class="links"><a href="../bath-friction/bath-friction.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/bath-friction">Source and checks</a></nav></article>
+<article><h2><a href="../phonon-thresholds/">Exact thresholds and onset densities for phonon number change in a pinned chain</a></h2>
+ <p>For a pinned nearest-neighbor dispersion, momentum conservation changes the first possible phonon-number-changing resonance at orders divisible by four. The eight-wave coupling threshold is √54/29. The paper computes the leading phase-space density at threshold.</p><nav class="links"><a href="../phonon-thresholds/phonon-thresholds.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/phonon-thresholds">Source and checks</a></nav></article>
+<article><h2><a href="../gibbs-tails/">Sharp dimension-free powers for correlations between ordered regions of long-range Gibbs chains</a></h2>
+ <p>How fast can correlations decay between ordered regions of a long-range Gibbs chain? We study the trace norm and both directions of relative entropy under a pairwise bound on interaction strength. A family of classical two-body interactions allows the leading constants to be calculated.</p><nav class="links"><a href="../gibbs-tails/gibbs-tails.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/gibbs-tails">Source and checks</a></nav></article>
+<article><h2><a href="../renewal-chain/">Linear second moments without a diffusive heat profile in a connected anharmonic chain</a></h2>
+ <p>A stationary anharmonic chain can have energy response with second moment of order time and still give a point mass after diffusive rescaling. Local charges in long segments and rare weak contacts control opposite sides of the current spectrum.</p><nav class="links"><a href="../renewal-chain/renewal-chain.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/renewal-chain">Source and checks</a></nav></article>
+<article><h2><a href="../binary-masses/">Binary harmonic chains with identical three-site laws and different low-frequency scattering orders</a></h2>
+ <p>Two stationary binary mass chains have the same joint mass distributions at every set of up to three sites. Their transfer matrices nevertheless fluctuate at different orders in frequency. The construction uses cells of 72 sites with masses one and two.</p><nav class="links"><a href="../binary-masses/binary-masses.pdf">Paper PDF</a><a href="https://github.com/Wangzhonghan311/thermal-transport-notes/tree/v1.0.0/binary-masses">Source and checks</a></nav></article>
+</main></body></html>
